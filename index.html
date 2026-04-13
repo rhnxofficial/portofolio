@@ -1,0 +1,502 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<title>Raihan Fadillah — Portfolio</title>
+<meta name="title" content="Raihan Fadillah — Portfolio">
+<meta name="description" content="Student interested in web development, backend, and AI. Building simple projects, REST APIs, and small tools.">
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://raihan.vercel.app/">
+<meta property="og:title" content="Raihan Fadillah — Portfolio">
+<meta property="og:description" content="Student interested in web development, backend, and AI. Building simple projects, REST APIs, and small tools.">
+<meta property="og:image" content="https://raihan.vercel.app/media/img/thumbnail.jpg">
+
+<meta property="twitter:card" content="summary_large_image">
+<meta property="twitter:url" content="https://raihan.vercel.app/">
+<meta property="twitter:title" content="Raihan Fadillah — Portfolio">
+<meta property="twitter:description" content="Student interested in web development, backend, and AI. Building simple projects, REST APIs, and small tools.">
+<meta property="twitter:image" content="https://raihan.vercel.app/media/img/thumbnail.jpg">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap"
+      rel="stylesheet"
+    />
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+  </head>
+
+  <body class="bg-white font-mono">
+
+<section id="profile" class="mt-10 px-6">
+  <div class="max-w-3xl mx-auto">
+    <div
+      class="flex items-center gap-4 justify-center"
+      data-aos="fade-down"
+    >
+      <img
+        src="/media/img/raihan.webp"
+        alt="Profile"
+        class="w-40 h-40 object-cover border border-gray-300 custom-shape"
+      />
+
+      <div>
+       <h1 id="decodeProfile" class="text-lg font-gemeli-bold">
+  RAIHAN FADILLAH
+</h1>
+
+        <div
+          class="grid grid-cols-[16px_1fr] gap-2 mt-1 text-gray-600 items-start"
+        >
+          <i class="fa-solid fa-city text-sm mt-[2px]"></i>
+          <p class="text-sm font-gemeli-bold leading-snug">
+            Tasikmalaya, Jawa Barat, Indonesia
+          </p>
+        </div>
+      </div>
+    </div>
+    <div
+      class="mt-10 px-2 font-gemeli-bold max-w-md mx-auto text-center"
+      data-aos="fade-up"
+      data-aos-delay="200"
+    >
+   <p class="text-sm text-gray-600 leading-relaxed">
+  Hello, I'm Raihan Fadillah. I'm a student with an interest in web
+  development, backend, and AI. I'm currently learning and building
+  simple projects, REST APIs, and small tools to practice and
+  improve my skills.
+</p>
+    </div>
+
+   
+    </div>
+<div
+  class="mt-6 max-w-md mx-auto"
+  data-aos="fade-up"
+  data-aos-delay="300"
+>
+  <div class="p-3">
+
+    <div class="flex items-center gap-4">
+      <img 
+        src="https://picsum.photos/80" 
+        class="w-16 h-16 rounded-xl object-cover"
+      />
+      <div class="flex-1 flex flex-col justify-center">
+        <p class="text-sm font-gemeli-bold text-gray-700">
+          2 PHUT HON FUNK
+        </p>
+        <p class="text-xs text-gray-400 font-gemeli-bold">
+         MGD Composer
+        </p>
+        <div id="equalizer" class="flex items-center justify-between h-8 mt-2 w-full">
+          <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+          <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+          <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+          <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+          <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+          <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+          <span class="bar"></span><span class="bar"></span>
+        </div>
+      </div>
+      <button id="playBtn"
+        class="w-10 h-10 flex items-center justify-center rounded-full bg-sky-400 text-white hover:scale-105 transition">
+        <i class="fa-solid fa-play text-sm"></i>
+      </button>
+
+    </div>
+
+    <audio id="audio">
+      <source src="/media/audio/music.mp3">
+    </audio>
+
+  </div>
+</div>
+  </div>
+</section>
+    <section id="mygallery" class="mt-6 pt-10 px-6">
+      <h2 class="text-sm font-gemeli-bold mb-6 text-center" data-aos="fade-up">
+        MY GALERRY
+      </h2>
+      <div class="gallery-grid" data-aos="zoom-in" data-aos-delay="200">
+        <img src="https://picsum.photos/200/200?random=1" class="g g1" />
+        <img src="https://picsum.photos/200/200?random=2" class="g g2" />
+        <img src="https://picsum.photos/200/200?random=3" class="g g3" />
+        <img src="https://picsum.photos/200/200?random=4" class="g g4" />
+        <img src="/media/img/gambar-center.png" class="g center" />
+
+        <img src="https://picsum.photos/200/200?random=5" class="g g5" />
+        <img src="https://picsum.photos/200/200?random=6" class="g g6" />
+        <img src="https://picsum.photos/200/200?random=7" class="g g7" />
+        <img src="https://picsum.photos/200/200?random=8" class="g g8" />
+      </div>
+    </section>
+
+    <section id="myproject" class="pt-20 px-6">
+      <h2 class="text-sm font-gemeli-bold mb-6 text-center" data-aos="fade-up">
+        MY PROJECT
+      </h2>
+
+      <div
+        class="project-wrap relative w-full max-w-md mx-auto h-[300px]"
+        data-aos="fade-up"
+        data-aos-delay="200"
+      >
+
+        <div
+          class="project-center absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-10"
+        >
+          <i class="fa-solid fa-disease text-3xl text-slate-600"></i>
+        </div>
+
+        <div class="absolute n1 flex flex-col items-center z-10">
+          <a href="https://rhnx.xyz" target="_blank">
+            <img src="/media/img/rhnx.jpg" class="node" />
+          </a>
+          <span class="text-[10px] text-gray-500 mt-1 font-gemeli-bold"
+            >rhnx</span
+          >
+        </div>
+
+        <div class="absolute n2 flex flex-col items-center z-10">
+          <a href="https://ai.rhnx.xyz" target="_blank">
+            <img src="/media/img/rynexchat.jpeg" class="node" />
+          </a>
+          <span class="text-[10px] text-gray-500 mt-1 font-gemeli-bold"
+            >rynexchat</span
+          >
+        </div>
+
+        <div class="absolute n3 flex flex-col items-center z-10">
+          <a href="#" target="_blank">
+            <img src="/media/img/ehz.png" class="node" />
+          </a>
+          <span class="text-[10px] text-gray-500 mt-1 font-gemeli-bold"
+            >ehzstore</span
+          >
+        </div>
+
+        <svg
+          class="lines absolute inset-0 w-full h-full z-0 pointer-events-none"
+          viewBox="0 0 300 300"
+        >
+          <path
+            d="M150 150 C150 100, 80 100, 80 60"
+            stroke="#cbd5e1"
+            stroke-width="1.5"
+            fill="none"
+          />
+          <path
+            d="M150 150 C200 150, 220 200, 250 210"
+            stroke="#cbd5e1"
+            stroke-width="1.5"
+            fill="none"
+          />
+          <path
+            d="M150 150 C130 180, 100 220, 60 240"
+            stroke="#cbd5e1"
+            stroke-width="1.5"
+            fill="none"
+          />
+        </svg>
+      </div>
+    </section>
+
+    <section class="mt-16 px-6">
+      <h2 class="text-sm font-gemeli-bold mb-8 text-center" data-aos="fade-up">
+        MY SKILLS
+      </h2>
+
+      <div class="skills-wrap" data-aos="fade-up" data-aos-delay="200">
+
+        <div class="skill" data-aos="fade-up" data-aos-delay="300">
+          <div class="skill-bar">
+            <div class="skill-block html"></div>
+            <div class="skill-block html"></div>
+            <div class="skill-block html"></div>
+            <div class="skill-block html"></div>
+            <div class="skill-block html"></div>
+            <div class="skill-block html"></div>
+            <div class="skill-block html"></div>
+            <span class="skill-percent text-orange-500 text-xs font-semibold"
+              >70%</span
+            >
+          </div>
+          <i class="fa-brands fa-html5 text-orange-500"></i>
+        </div>
+
+        <div class="skill" data-aos="fade-up" data-aos-delay="350">
+          <div class="skill-bar">
+            <div class="skill-block css"></div>
+            <div class="skill-block css"></div>
+            <div class="skill-block css"></div>
+            <div class="skill-block css"></div>
+            <div class="skill-block css"></div>
+            <span class="skill-percent text-blue-500 text-xs font-semibold"
+              >50%</span
+            >
+          </div>
+          <i class="fa-brands fa-css3-alt text-blue-500"></i>
+        </div>
+
+        <div class="skill" data-aos="fade-up" data-aos-delay="400">
+          <div class="skill-bar">
+            <div class="skill-block js"></div>
+            <div class="skill-block js"></div>
+            <div class="skill-block js"></div>
+            <div class="skill-block js"></div>
+            <div class="skill-block js"></div>
+            <div class="skill-block js"></div>
+            <span class="skill-percent text-yellow-500 text-xs font-semibold"
+              >60%</span
+            >
+          </div>
+          <i class="fa-brands fa-js text-yellow-500"></i>
+        </div>
+
+        <div class="skill" data-aos="fade-up" data-aos-delay="450">
+          <div class="skill-bar">
+            <div class="skill-block node"></div>
+            <div class="skill-block node"></div>
+            <div class="skill-block node"></div>
+            <div class="skill-block node"></div>
+            <span class="skill-percent text-green-500 text-xs font-semibold"
+              >40%</span
+            >
+          </div>
+          <i class="fa-brands fa-node-js text-green-500"></i>
+        </div>
+
+        <div class="skill" data-aos="fade-up" data-aos-delay="500">
+          <div class="skill-bar">
+            <div class="skill-block python"></div>
+            <div class="skill-block python"></div>
+            <div class="skill-block python"></div>
+            <span class="skill-percent text-indigo-500 text-xs font-gemeli-bold"
+              >30%</span
+            >
+          </div>
+          <i class="fa-brands fa-python text-indigo-500"></i>
+        </div>
+      </div>
+    </section>
+
+    <section class="mt-24 px-6">
+      <div class="max-w-xl mx-auto">
+        <h2 class="text-sm font-gemeli-bold text-center" data-aos="fade-up">
+          MY JOURNEY
+        </h2>
+
+        <div
+          class="h-[420px] overflow-y-auto snap-y snap-mandatory flex flex-col items-center"
+        >
+          <div
+            class="journey-item snap-center"
+            data-aos="fade-up"
+            data-aos-delay="100"
+          >
+            <div class="w-px h-10 bg-gray-500"></div>
+
+          <a
+  href="https://github.com/rhnxofficial"
+  class="journey-card group relative block w-full overflow-hidden shadow-sm hover:shadow-md transition"
+>
+  <div class="h-1 bg-sky-400"></div>
+
+  <div class="flex items-center">
+    <div class="flex-1 px-3 py-2 text-left flex flex-col">
+      <span class="text-[10px] text-gray-400 font-gemeli-bold">
+        2021
+      </span>
+
+      <p class="text-xs font-gemeli-bold text-gray-700">
+       Start learning HTML & CSS programming
+      </p>
+    </div>
+
+    <img
+      src="https://picsum.photos/60/60?random=1"
+      class="w-14 self-stretch h-auto object-cover"
+    />
+  </div>
+  <div class="absolute inset-0 flex items-center justify-center 
+              bg-black/20 opacity-0 group-hover:opacity-100 
+              transition duration-300">
+    <i class="fa-solid fa-arrow-up-from-bracket text-white text-lg"></i>
+  </div>
+</a>
+            <div class="w-px h-2 bg-gray-500"></div>
+          </div>
+          <div
+            class="journey-item snap-center"
+            data-aos="fade-up"
+            data-aos-delay="200"
+          >
+            <div class="w-px h-2 bg-gray-500"></div>
+
+            <a
+              href="https://github.com/rhnxofficial/rhnx-bot"
+            class="journey-card group relative block w-full overflow-hidden shadow-sm hover:shadow-md transition"
+              data-aos="zoom-in"
+              data-aos-delay="250"
+            >
+              <div class="h-1 bg-emerald-400"></div>
+
+              <div class="flex items-center">
+                <div class="flex-1 px-3 py-2 text-left flex flex-col">
+                  <span class="text-[10px] text-gray-400 font-gemeli-bold">
+                    2022
+                  </span>
+
+                  <p class="text-xs font-gemeli-bold text-gray-700">
+                 Create the first WhatsApp bot with NodeJS
+                  </p>
+                  </span>
+                </div>
+
+                <img
+                  src="https://picsum.photos/60/60?random=2"
+                  class="w-14 self-stretch h-auto object-cover"
+                />
+              </div>
+  <div class="absolute inset-0 flex items-center justify-center 
+              bg-black/20 opacity-0 group-hover:opacity-100 
+              transition duration-300">
+    <i class="fa-solid fa-arrow-up-from-bracket text-white text-lg"></i>
+  </div>
+            </a>
+
+            <div class="w-px h-2 bg-gray-500"></div>
+          </div>
+          <div
+            class="journey-item snap-center"
+            data-aos="fade-up"
+            data-aos-delay="300"
+          >
+            <div class="w-px h-2 bg-gray-500"></div>
+
+            <a
+              href="https://github.com/rhnxofficial/telegram_bot"
+               class="journey-card group relative block w-full overflow-hidden shadow-sm hover:shadow-md transition"
+              data-aos="zoom-in"
+              data-aos-delay="350"
+            >
+              <div class="h-1 bg-purple-400"></div>
+
+              <div class="flex items-stretch">
+                <div class="flex-1 px-3 py-2 text-left flex flex-col">
+                  <span class="text-[10px] text-gray-400 font-gemeli-bold">
+                    2023
+                  </span>
+
+                  <p class="text-xs font-gemeli-bold text-gray-700">
+                    Create a Telegram bot with NodeJS
+                  </p>
+                </div>
+
+                <img
+                  src="https://picsum.photos/60/60?random=3"
+                  class="w-14 self-stretch h-auto object-cover"
+                />
+              </div>
+                <div class="absolute inset-0 flex items-center justify-center 
+              bg-black/20 opacity-0 group-hover:opacity-100 
+              transition duration-300">
+    <i class="fa-solid fa-arrow-up-from-bracket text-white text-lg"></i>
+  </div>
+            </a>
+
+            <div class="w-px h-2 bg-gray-500"></div>
+          </div>
+          <div
+            class="journey-item snap-center"
+            data-aos="fade-up"
+            data-aos-delay="400"
+          >
+            <div class="w-px h-2 bg-gray-500"></div>
+
+            <a
+              href="#"
+                 class="journey-card group relative block w-full overflow-hidden shadow-sm hover:shadow-md transition"
+              data-aos="zoom-in"
+              data-aos-delay="450"
+            >
+              <div class="h-1 bg-amber-400"></div>
+
+              <div class="flex items-center">
+                <div class="flex-1 px-3 py-2 text-left flex flex-col">
+                  <span class="text-[10px] text-gray-400 font-gemeli-bold">
+                    2024
+                  </span>
+
+                  <p class="text-xs font-gemeli-bold text-gray-700">
+                    Focus on Learning AI & Machine Learning
+                  </p>
+                </div>
+                <img
+                  src="https://picsum.photos/60/60?random=4"
+                  class="w-14 self-stretch h-auto object-cover"
+                />
+              </div>
+              <div class="absolute inset-0 flex items-center justify-center 
+              bg-black/20 opacity-0 group-hover:opacity-100 
+              transition duration-300">
+    <i class="fa-solid fa-arrow-up-from-bracket text-white text-lg"></i>
+  </div>
+            </a>
+
+            <div class="w-px h-10 bg-gray-500"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer class="mt-10 px-6 py-10 border-t border-gray-200">
+      <div class="max-w-3xl mx-auto flex items-center justify-between">
+        <div class="pr-4">
+          <h3 class="text-lg font-gemeli-bold">Raihan Fadillah</h3>
+
+          <p class="text-sm text-gray-500 mt-2 font-gemeli-bold">
+           Developer who is learning Web, Backend & AI
+          </p>
+
+          <div class="flex gap-4 mt-3 text-gray-500">
+            <a href="https://github.com/rhnxofficial" class="hover:text-sky-500 transition">
+              <i class="fa-brands fa-github"></i>
+            </a>
+
+            <a href="https://www.instagram.com/raihanfdilh" class="hover:text-sky-500 transition">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+
+            <a href="#" class="hover:text-sky-500 transition">
+              <i class="fa-brands fa-linkedin"></i>
+            </a>
+
+            <a href="#" class="hover:text-sky-500 transition">
+              <i class="fa-solid fa-envelope"></i>
+            </a>
+          </div>
+
+          <p class="text-xs text-gray-400 mt-4 font-gemeli-bold">
+            © 2026 Raihan Fadillah. All rights reserved.
+          </p>
+        </div>
+        <div
+          class="text-sky-100 text-5xl sm:text-8xl md:text-7xl opacity-100 flex-shrink-0"
+        >
+          <i class="fa-solid fa-disease"></i>
+        </div>
+      </div>
+    </footer>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="script.js"></script>
+  </body>
+</html>

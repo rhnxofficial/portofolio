@@ -1,0 +1,369 @@
+@font-face {
+  font-family: "gemeli-bold";
+  src: url("/media/fonts/gemeli-bold.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "gemeli-italic";
+  src: url("/media/fonts/gemeli-italic.ttf") format("truetype");
+}
+
+.font-gemeli-bold {
+  font-family: "gemeli-bold", monospace;
+}
+
+.font-gemeli-italic {
+  font-family: "gemeli-italic", monospace;
+}
+
+/* #mygallery {
+  background:
+    repeating-linear-gradient(
+      -45deg,
+      #e5e7eb 0,
+      #e5e7eb 1px,
+      transparent 1px,
+      transparent 7px
+    ),
+    repeating-linear-gradient(
+      45deg,
+      #e5e7eb 0,
+      #e5e7eb 1px,
+      transparent 1px,
+      transparent 7px
+    );
+} */
+
+/* body {
+  background: repeating-linear-gradient(
+    -45deg,
+    #e5e7eb 0,
+    #e5e7eb 1px,
+    transparent 1px,
+    transparent 7px
+  );
+} */
+body {
+  background: #ffffff;
+  overflow-x: hidden;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+
+  background:
+    radial-gradient(
+      circle at 20% 30%,
+      rgba(56, 189, 248, 0.25),
+      transparent 40%
+    ),
+    radial-gradient(
+      circle at 80% 60%,
+      rgba(56, 189, 248, 0.25),
+      transparent 40%
+    ),
+    radial-gradient(
+      circle at 50% 80%,
+      rgba(56, 189, 248, 0.25),
+      transparent 40%
+    );
+
+  animation: pulseMove 12s ease-in-out infinite;
+}
+
+@keyframes pulseMove {
+  0% {
+    filter: blur(40px);
+    opacity: 0.6;
+  }
+  50% {
+    filter: blur(60px);
+    opacity: 0.9;
+  }
+  100% {
+    filter: blur(40px);
+    opacity: 0.6;
+  }
+}
+.custom-shape {
+  clip-path: polygon(
+    50% 0%,
+    /* segitiga atas */ 100% 25%,
+    100% 75%,
+    /* sisi kanan kotak */ 50% 100%,
+    /* segitiga bawah */ 0% 75%,
+    0% 25% /* sisi kiri kotak */
+  );
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  max-width: 320px;
+  margin: auto;
+  place-items: center;
+}
+
+.g {
+  width: 64px;
+  height: 64px;
+  object-fit: cover;
+  border: 2px solid #e5e7eb;
+}
+
+/* tengah */
+.center {
+  width: 90px;
+  height: 90px;
+  clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+  border: 2px solid #d1d5db;
+}
+
+/* custom shapes */
+.g1 {
+  clip-path: polygon(0 0, 100% 0, 85% 100%, 0 100%);
+}
+.g2 {
+  border-radius: 20px 4px 20px 4px;
+}
+.g3 {
+  clip-path: polygon(0 15%, 100% 0, 100% 85%, 0 100%);
+}
+
+.g4 {
+  border-radius: 50% 0 50% 0;
+}
+.g5 {
+  clip-path: polygon(10% 0, 90% 0, 100% 100%, 0 100%);
+}
+
+.g6 {
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+.g7 {
+  clip-path: polygon(0 0, 100% 15%, 85% 100%, 0 85%);
+}
+.g8 {
+  border-radius: 8px 20px 8px 20px;
+}
+
+.gallery-grid {
+  position: relative;
+}
+
+/* animasi halus */
+.g {
+  transition: all 0.35s ease;
+}
+
+/* saat center di hover */
+.gallery-grid:has(.center:hover) .g:not(.center),
+.gallery-grid:has(.center:active) .g:not(.center) {
+  transform: scale(0.9);
+  filter: brightness(0.9);
+}
+
+/* menyebar */
+.gallery-grid:has(.center:hover) .g1 {
+  transform: translate(-10px, -10px) rotate(-4deg);
+}
+.gallery-grid:has(.center:hover) .g2 {
+  transform: translate(0, -12px);
+}
+.gallery-grid:has(.center:hover) .g3 {
+  transform: translate(10px, -10px) rotate(4deg);
+}
+
+.gallery-grid:has(.center:hover) .g4 {
+  transform: translate(-14px, 0);
+}
+.gallery-grid:has(.center:hover) .g5 {
+  transform: translate(14px, 0);
+}
+
+.gallery-grid:has(.center:hover) .g6 {
+  transform: translate(-10px, 10px) rotate(4deg);
+}
+.gallery-grid:has(.center:hover) .g7 {
+  transform: translate(0, 12px);
+}
+.gallery-grid:has(.center:hover) .g8 {
+  transform: translate(10px, 10px) rotate(-4deg);
+}
+
+/* efek tengah */
+.center {
+  transition: 0.3s ease;
+}
+
+.center:hover,
+.center:active {
+  transform: scale(1.1);
+  filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.15));
+}
+
+.project-wrap {
+  position: relative;
+  width: 100%;
+  max-width: 300px;
+  aspect-ratio: 1 / 1;
+  margin: auto;
+}
+
+/* center */
+.project-center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  border: 2px solid #e5e7eb;
+  width: 60px;
+  height: 60px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  z-index: 2;
+}
+
+.project-center svg {
+  width: 24px;
+  height: 24px;
+}
+
+/* garis */
+.lines {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.lines path {
+  fill: none;
+  stroke: #9ca3af;
+  stroke-width: 2;
+  stroke-dasharray: 4;
+}
+.lines {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.lines svg {
+  width: 100%;
+  height: 100%;
+}
+/* wrapper node */
+.node-wrap {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  z-index: 2;
+}
+
+.project-wrap {
+  transform: scale(1);
+}
+
+@media (min-width: 640px) {
+  .project-wrap {
+    max-width: 340px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .project-wrap {
+    max-width: 380px;
+  }
+}
+/* image */
+.node {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  border-radius: 9999px;
+  border: 1px solid #e5e7eb;
+}
+
+/* label */
+.label {
+  font-size: 10px;
+  color: #6b7280;
+  margin-top: 4px;
+}
+
+.n1 {
+  top: 50%;
+  left: 56%;
+  transform: translate(-120px, -110px);
+}
+
+.n2 {
+  top: 40%;
+  left: 45%;
+  transform: translate(110px, 90px);
+}
+
+.n3 {
+  top: 40%;
+  left: 50%;
+  transform: translate(-120px, 110px);
+}
+
+.skills-wrap {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 26px;
+  height: 170px;
+}
+
+.skill {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.skill-bar {
+  height: 130px;
+  width: 26px;
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 2px;
+}
+
+.skill-block {
+  width: 100%;
+  height: 10px;
+  border-radius: 2px;
+}
+
+/* warna */
+.html {
+  background: #f97316;
+}
+.css {
+  background: #3b82f6;
+}
+.js {
+  background: #eab308;
+}
+.node {
+  background: #22c55e;
+}
+.python {
+  background: #6366f1;
+}
+
+.skill i {
+  font-size: 18px;
+}
